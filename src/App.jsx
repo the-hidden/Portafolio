@@ -7,7 +7,6 @@ import Footer from './components/Footer.jsx'
 export default function App() {
   return (
     <div className="flex min-h-screen flex-col bg-white font-sans text-slate-800 antialiased">
-      {/* Enlace de accesibilidad: solo aparece al navegar con teclado */}
       <a
         href="#contenido"
         className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-white focus:px-4 focus:py-2 focus:shadow-lg"

@@ -1,27 +1,19 @@
-/**
- * ÚNICO archivo que necesitas editar para poner tu contenido.
- * Busca los textos entre [CORCHETES] y los que dicen TU-USUARIO.
- * (El título de la pestaña se cambia aparte, en index.html.)
- */
 
 export const profile = {
-  name: '[TU NOMBRE]',
-  role: '[TU ROL, p. ej. Desarrollador Frontend]',
+  name: 'Jonatha Sánhez',
+  role: 'Estudiante de Ciencias de la Computación',
   bio: '[Breve bio: quién eres, qué construyes y qué te interesa. Dos o tres frases bastan.]',
-  location: '[Ciudad, País]',
-  // Coloca tu foto en public/images/ y escribe aquí su ruta (sin "/" inicial)
+  location: 'San Salvador, El Salvador',
   photo: 'images/avatar.svg',
   skills: ['React', 'JavaScript', 'Tailwind CSS', 'HTML', 'CSS', 'Git'],
 }
 
-// Cada "id" debe coincidir con el id de su <section>
 export const navLinks = [
   { id: 'inicio', label: 'Inicio' },
   { id: 'proyectos', label: 'Proyectos' },
   { id: 'contacto', label: 'Contacto' },
 ]
 
-// Para añadir un proyecto, copia un bloque. Deja demoUrl o repoUrl en '' para ocultar ese botón.
 export const projects = [
   {
     id: 'proyecto-1',
@@ -54,10 +46,9 @@ export const projects = [
 
 export const contact = {
   message: '[Mensaje breve, p. ej. ¿Tienes un proyecto en mente? Escríbeme.]',
-  email: 'tu-correo@ejemplo.com',
-  // Elimina las redes que no uses
+  email: 'jonasanzsv@gmail.com',
   socials: [
-    { label: 'GitHub', url: 'https://github.com/TU-USUARIO' },
+    { label: 'GitHub', url: 'https://github.com/the-hidden' },
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/TU-USUARIO' },
     { label: 'X', url: 'https://x.com/TU-USUARIO' },
   ],

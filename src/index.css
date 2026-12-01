@@ -1,6 +1,5 @@
 @import "tailwindcss";
 
-/* Color de acento del sitio. Cambia estos valores para personalizarlo. */
 @theme {
   --color-brand-50: #eef2ff;
   --color-brand-100: #e0e7ff;
@@ -14,7 +13,6 @@
     -webkit-text-size-adjust: 100%;
   }
 
-  /* Desplazamiento suave solo si el usuario no pidió reducir el movimiento */
   @media (prefers-reduced-motion: no-preference) {
     html {
       scroll-behavior: smooth;
